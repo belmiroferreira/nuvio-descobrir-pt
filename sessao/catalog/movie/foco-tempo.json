@@ -1,0 +1,67 @@
+{
+  "metas": [
+    {
+      "id": "tt0088763",
+      "type": "movie",
+      "name": "Regresso ao Futuro",
+      "releaseInfo": "1985",
+      "poster": "https://images.metahub.space/poster/small/tt0088763/img"
+    },
+    {
+      "id": "tt0114746",
+      "type": "movie",
+      "name": "Doze Macacos",
+      "releaseInfo": "1995",
+      "poster": "https://images.metahub.space/poster/small/tt0114746/img"
+    },
+    {
+      "id": "tt0390384",
+      "type": "movie",
+      "name": "Primer",
+      "releaseInfo": "2004",
+      "poster": "https://images.metahub.space/poster/small/tt0390384/img"
+    },
+    {
+      "id": "tt2397535",
+      "type": "movie",
+      "name": "Predestination",
+      "releaseInfo": "2014",
+      "poster": "https://images.metahub.space/poster/small/tt2397535/img"
+    },
+    {
+      "id": "tt1276104",
+      "type": "movie",
+      "name": "Looper",
+      "releaseInfo": "2012",
+      "poster": "https://images.metahub.space/poster/small/tt1276104/img"
+    },
+    {
+      "id": "tt0945513",
+      "type": "movie",
+      "name": "O Código Base",
+      "releaseInfo": "2011",
+      "poster": "https://images.metahub.space/poster/small/tt0945513/img"
+    },
+    {
+      "id": "tt2194499",
+      "type": "movie",
+      "name": "Dá Tempo ao Tempo",
+      "releaseInfo": "2013",
+      "poster": "https://images.metahub.space/poster/small/tt2194499/img"
+    },
+    {
+      "id": "tt6723592",
+      "type": "movie",
+      "name": "Tenet",
+      "releaseInfo": "2020",
+      "poster": "https://images.metahub.space/poster/small/tt6723592/img"
+    },
+    {
+      "id": "tt0088247",
+      "type": "movie",
+      "name": "O Exterminador Implacável",
+      "releaseInfo": "1984",
+      "poster": "https://images.metahub.space/poster/small/tt0088247/img"
+    }
+  ]
+}

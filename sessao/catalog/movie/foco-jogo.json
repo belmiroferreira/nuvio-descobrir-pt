@@ -1,0 +1,74 @@
+{
+  "metas": [
+    {
+      "id": "tt1677720",
+      "type": "movie",
+      "name": "Ready Player One – Jogador 1",
+      "releaseInfo": "2018",
+      "poster": "https://images.metahub.space/poster/small/tt1677720/img"
+    },
+    {
+      "id": "tt6264654",
+      "type": "movie",
+      "name": "Free Guy – Herói Improvável",
+      "releaseInfo": "2021",
+      "poster": "https://images.metahub.space/poster/small/tt6264654/img"
+    },
+    {
+      "id": "tt2283362",
+      "type": "movie",
+      "name": "Jumanji – Bem-vindos à Selva",
+      "releaseInfo": "2017",
+      "poster": "https://images.metahub.space/poster/small/tt2283362/img"
+    },
+    {
+      "id": "tt7975244",
+      "type": "movie",
+      "name": "Jumanji – O Nível Seguinte",
+      "releaseInfo": "2019",
+      "poster": "https://images.metahub.space/poster/small/tt7975244/img"
+    },
+    {
+      "id": "tt0084827",
+      "type": "movie",
+      "name": "Tron",
+      "releaseInfo": "1982",
+      "poster": "https://images.metahub.space/poster/small/tt0084827/img"
+    },
+    {
+      "id": "tt1104001",
+      "type": "movie",
+      "name": "Tron – O Legado",
+      "releaseInfo": "2010",
+      "poster": "https://images.metahub.space/poster/small/tt1104001/img"
+    },
+    {
+      "id": "tt1772341",
+      "type": "movie",
+      "name": "Força Ralph",
+      "releaseInfo": "2012",
+      "poster": "https://images.metahub.space/poster/small/tt1772341/img"
+    },
+    {
+      "id": "tt5848272",
+      "type": "movie",
+      "name": "Ralph vs Internet",
+      "releaseInfo": "2018",
+      "poster": "https://images.metahub.space/poster/small/tt5848272/img"
+    },
+    {
+      "id": "tt2120120",
+      "type": "movie",
+      "name": "Pixels",
+      "releaseInfo": "2015",
+      "poster": "https://images.metahub.space/poster/small/tt2120120/img"
+    },
+    {
+      "id": "tt0120907",
+      "type": "movie",
+      "name": "eXistenZ",
+      "releaseInfo": "1999",
+      "poster": "https://images.metahub.space/poster/small/tt0120907/img"
+    }
+  ]
+}

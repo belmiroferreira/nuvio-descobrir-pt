@@ -1,0 +1,60 @@
+{
+  "metas": [
+    {
+      "id": "tt0446029",
+      "type": "movie",
+      "name": "Scott Pilgrim Contra o Mundo",
+      "releaseInfo": "2010",
+      "poster": "https://images.metahub.space/poster/small/tt0446029/img"
+    },
+    {
+      "id": "tt1250777",
+      "type": "movie",
+      "name": "Kick-Ass",
+      "releaseInfo": "2010",
+      "poster": "https://images.metahub.space/poster/small/tt1250777/img"
+    },
+    {
+      "id": "tt0167190",
+      "type": "movie",
+      "name": "Hellboy",
+      "releaseInfo": "2004",
+      "poster": "https://images.metahub.space/poster/small/tt0167190/img"
+    },
+    {
+      "id": "tt1431045",
+      "type": "movie",
+      "name": "Deadpool",
+      "releaseInfo": "2016",
+      "poster": "https://images.metahub.space/poster/small/tt1431045/img"
+    },
+    {
+      "id": "tt0096895",
+      "type": "movie",
+      "name": "Batman",
+      "releaseInfo": "1989",
+      "poster": "https://images.metahub.space/poster/small/tt0096895/img"
+    },
+    {
+      "id": "tt0087332",
+      "type": "movie",
+      "name": "Os Caça-Fantasmas",
+      "releaseInfo": "1984",
+      "poster": "https://images.metahub.space/poster/small/tt0087332/img"
+    },
+    {
+      "id": "tt0468569",
+      "type": "movie",
+      "name": "O Cavaleiro das Trevas",
+      "releaseInfo": "2008",
+      "poster": "https://images.metahub.space/poster/small/tt0468569/img"
+    },
+    {
+      "id": "tt0096256",
+      "type": "movie",
+      "name": "Eles Vivem",
+      "releaseInfo": "1988",
+      "poster": "https://images.metahub.space/poster/small/tt0096256/img"
+    }
+  ]
+}

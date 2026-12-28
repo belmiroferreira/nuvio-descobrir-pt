@@ -1,0 +1,77 @@
+{
+  "id": "pt.foco.selecoes",
+  "name": "Sessão em casa",
+  "version": "1.0.0",
+  "description": "Seleções de cinema, videojogos e ficção científica. Apenas catálogos de filmes.",
+  "types": [
+    "movie"
+  ],
+  "resources": [
+    "catalog"
+  ],
+  "catalogs": [
+    {
+      "id": "foco-imax",
+      "name": "IMAX Enhanced",
+      "type": "movie",
+      "extra": [],
+      "showInHome": false
+    },
+    {
+      "id": "foco-comando",
+      "name": "Do comando ao cinema",
+      "type": "movie",
+      "extra": [],
+      "showInHome": false
+    },
+    {
+      "id": "foco-jogo",
+      "name": "Dentro do jogo",
+      "type": "movie",
+      "extra": [],
+      "showInHome": false
+    },
+    {
+      "id": "foco-cyberpunk",
+      "name": "Cyberpunk",
+      "type": "movie",
+      "extra": [],
+      "showInHome": false
+    },
+    {
+      "id": "foco-culto",
+      "name": "Heróis de culto",
+      "type": "movie",
+      "extra": [],
+      "showInHome": false
+    },
+    {
+      "id": "foco-tempo",
+      "name": "Viagens no tempo",
+      "type": "movie",
+      "extra": [],
+      "showInHome": false
+    },
+    {
+      "id": "foco-ia",
+      "name": "Inteligência artificial",
+      "type": "movie",
+      "extra": [],
+      "showInHome": false
+    },
+    {
+      "id": "foco-espaco",
+      "name": "Espaço profundo",
+      "type": "movie",
+      "extra": [],
+      "showInHome": false
+    },
+    {
+      "id": "foco-paralelos",
+      "name": "Mundos paralelos",
+      "type": "movie",
+      "extra": [],
+      "showInHome": false
+    }
+  ]
+}

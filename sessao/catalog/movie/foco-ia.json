@@ -1,0 +1,67 @@
+{
+  "metas": [
+    {
+      "id": "tt0470752",
+      "type": "movie",
+      "name": "Ex Machina",
+      "releaseInfo": "2014",
+      "poster": "https://images.metahub.space/poster/small/tt0470752/img"
+    },
+    {
+      "id": "tt1798709",
+      "type": "movie",
+      "name": "Uma História de Amor",
+      "releaseInfo": "2013",
+      "poster": "https://images.metahub.space/poster/small/tt1798709/img"
+    },
+    {
+      "id": "tt0212720",
+      "type": "movie",
+      "name": "A.I. Inteligência Artificial",
+      "releaseInfo": "2001",
+      "poster": "https://images.metahub.space/poster/small/tt0212720/img"
+    },
+    {
+      "id": "tt0343818",
+      "type": "movie",
+      "name": "Eu, Robot",
+      "releaseInfo": "2004",
+      "poster": "https://images.metahub.space/poster/small/tt0343818/img"
+    },
+    {
+      "id": "tt0182789",
+      "type": "movie",
+      "name": "O Homem Bicentenário",
+      "releaseInfo": "1999",
+      "poster": "https://images.metahub.space/poster/small/tt0182789/img"
+    },
+    {
+      "id": "tt1823672",
+      "type": "movie",
+      "name": "Chappie",
+      "releaseInfo": "2015",
+      "poster": "https://images.metahub.space/poster/small/tt1823672/img"
+    },
+    {
+      "id": "tt2209764",
+      "type": "movie",
+      "name": "Transcendence",
+      "releaseInfo": "2014",
+      "poster": "https://images.metahub.space/poster/small/tt2209764/img"
+    },
+    {
+      "id": "tt0910970",
+      "type": "movie",
+      "name": "WALL·E",
+      "releaseInfo": "2008",
+      "poster": "https://images.metahub.space/poster/small/tt0910970/img"
+    },
+    {
+      "id": "tt0091949",
+      "type": "movie",
+      "name": "Curto-Circuito",
+      "releaseInfo": "1986",
+      "poster": "https://images.metahub.space/poster/small/tt0091949/img"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "metas": [
+    {
+      "id": "tt0816692",
+      "type": "movie",
+      "name": "Interstellar",
+      "releaseInfo": "2014",
+      "poster": "https://images.metahub.space/poster/small/tt0816692/img"
+    },
+    {
+      "id": "tt0062622",
+      "type": "movie",
+      "name": "2001 – Odisseia no Espaço",
+      "releaseInfo": "1968",
+      "poster": "https://images.metahub.space/poster/small/tt0062622/img"
+    },
+    {
+      "id": "tt0078748",
+      "type": "movie",
+      "name": "Alien – O 8.º Passageiro",
+      "releaseInfo": "1979",
+      "poster": "https://images.metahub.space/poster/small/tt0078748/img"
+    },
+    {
+      "id": "tt0118884",
+      "type": "movie",
+      "name": "Contacto",
+      "releaseInfo": "1997",
+      "poster": "https://images.metahub.space/poster/small/tt0118884/img"
+    },
+    {
+      "id": "tt3659388",
+      "type": "movie",
+      "name": "Perdido em Marte",
+      "releaseInfo": "2015",
+      "poster": "https://images.metahub.space/poster/small/tt3659388/img"
+    },
+    {
+      "id": "tt0448134",
+      "type": "movie",
+      "name": "Sunshine – Alerta Solar",
+      "releaseInfo": "2007",
+      "poster": "https://images.metahub.space/poster/small/tt0448134/img"
+    },
+    {
+      "id": "tt1160419",
+      "type": "movie",
+      "name": "Dune",
+      "releaseInfo": "2021",
+      "poster": "https://images.metahub.space/poster/small/tt1160419/img"
+    },
+    {
+      "id": "tt2935510",
+      "type": "movie",
+      "name": "Ad Astra",
+      "releaseInfo": "2019",
+      "poster": "https://images.metahub.space/poster/small/tt2935510/img"
+    }
+  ]
+}

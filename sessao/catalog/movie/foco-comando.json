@@ -1,0 +1,60 @@
+{
+  "metas": [
+    {
+      "id": "tt6718170",
+      "type": "movie",
+      "name": "Super Mario Bros. O Filme",
+      "releaseInfo": "2023",
+      "poster": "https://images.metahub.space/poster/small/tt6718170/img"
+    },
+    {
+      "id": "tt3794354",
+      "type": "movie",
+      "name": "Sonic – O Filme",
+      "releaseInfo": "2020",
+      "poster": "https://images.metahub.space/poster/small/tt3794354/img"
+    },
+    {
+      "id": "tt1464335",
+      "type": "movie",
+      "name": "Uncharted – Fora do Mapa",
+      "releaseInfo": "2022",
+      "poster": "https://images.metahub.space/poster/small/tt1464335/img"
+    },
+    {
+      "id": "tt1365519",
+      "type": "movie",
+      "name": "Tomb Raider",
+      "releaseInfo": "2018",
+      "poster": "https://images.metahub.space/poster/small/tt1365519/img"
+    },
+    {
+      "id": "tt5884052",
+      "type": "movie",
+      "name": "Pokémon Detetive Pikachu",
+      "releaseInfo": "2019",
+      "poster": "https://images.metahub.space/poster/small/tt5884052/img"
+    },
+    {
+      "id": "tt0384537",
+      "type": "movie",
+      "name": "Silent Hill",
+      "releaseInfo": "2006",
+      "poster": "https://images.metahub.space/poster/small/tt0384537/img"
+    },
+    {
+      "id": "tt0120804",
+      "type": "movie",
+      "name": "Resident Evil",
+      "releaseInfo": "2002",
+      "poster": "https://images.metahub.space/poster/small/tt0120804/img"
+    },
+    {
+      "id": "tt4495098",
+      "type": "movie",
+      "name": "Gran Turismo",
+      "releaseInfo": "2023",
+      "poster": "https://images.metahub.space/poster/small/tt4495098/img"
+    }
+  ]
+}

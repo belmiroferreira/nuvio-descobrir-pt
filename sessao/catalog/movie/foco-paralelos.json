@@ -1,0 +1,67 @@
+{
+  "metas": [
+    {
+      "id": "tt6710474",
+      "type": "movie",
+      "name": "Tudo em Todo o Lado ao Mesmo Tempo",
+      "releaseInfo": "2022",
+      "poster": "https://images.metahub.space/poster/small/tt6710474/img"
+    },
+    {
+      "id": "tt4633694",
+      "type": "movie",
+      "name": "Homem-Aranha: No Universo-Aranha",
+      "releaseInfo": "2018",
+      "poster": "https://images.metahub.space/poster/small/tt4633694/img"
+    },
+    {
+      "id": "tt9362722",
+      "type": "movie",
+      "name": "Homem-Aranha: Através do Aranhaverso",
+      "releaseInfo": "2023",
+      "poster": "https://images.metahub.space/poster/small/tt9362722/img"
+    },
+    {
+      "id": "tt9419884",
+      "type": "movie",
+      "name": "Doutor Estranho no Multiverso da Loucura",
+      "releaseInfo": "2022",
+      "poster": "https://images.metahub.space/poster/small/tt9419884/img"
+    },
+    {
+      "id": "tt10872600",
+      "type": "movie",
+      "name": "Homem-Aranha: Sem Volta a Casa",
+      "releaseInfo": "2021",
+      "poster": "https://images.metahub.space/poster/small/tt10872600/img"
+    },
+    {
+      "id": "tt2866360",
+      "type": "movie",
+      "name": "Coherence",
+      "releaseInfo": "2013",
+      "poster": "https://images.metahub.space/poster/small/tt2866360/img"
+    },
+    {
+      "id": "tt1549572",
+      "type": "movie",
+      "name": "Outra Terra",
+      "releaseInfo": "2011",
+      "poster": "https://images.metahub.space/poster/small/tt1549572/img"
+    },
+    {
+      "id": "tt0267804",
+      "type": "movie",
+      "name": "The One",
+      "releaseInfo": "2001",
+      "poster": "https://images.metahub.space/poster/small/tt0267804/img"
+    },
+    {
+      "id": "tt0363771",
+      "type": "movie",
+      "name": "As Crónicas de Nárnia: O Leão, a Feiticeira e o Guarda-Roupa",
+      "releaseInfo": "2005",
+      "poster": "https://images.metahub.space/poster/small/tt0363771/img"
+    }
+  ]
+}

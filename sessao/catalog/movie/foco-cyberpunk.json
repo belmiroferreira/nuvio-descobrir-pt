@@ -1,0 +1,67 @@
+{
+  "metas": [
+    {
+      "id": "tt0083658",
+      "type": "movie",
+      "name": "Blade Runner – Perigo Iminente",
+      "releaseInfo": "1982",
+      "poster": "https://images.metahub.space/poster/small/tt0083658/img"
+    },
+    {
+      "id": "tt1856101",
+      "type": "movie",
+      "name": "Blade Runner 2049",
+      "releaseInfo": "2017",
+      "poster": "https://images.metahub.space/poster/small/tt1856101/img"
+    },
+    {
+      "id": "tt0113568",
+      "type": "movie",
+      "name": "Ghost in the Shell",
+      "releaseInfo": "1995",
+      "poster": "https://images.metahub.space/poster/small/tt0113568/img"
+    },
+    {
+      "id": "tt0437086",
+      "type": "movie",
+      "name": "Alita – Anjo de Combate",
+      "releaseInfo": "2019",
+      "poster": "https://images.metahub.space/poster/small/tt0437086/img"
+    },
+    {
+      "id": "tt0094625",
+      "type": "movie",
+      "name": "Akira",
+      "releaseInfo": "1988",
+      "poster": "https://images.metahub.space/poster/small/tt0094625/img"
+    },
+    {
+      "id": "tt0133093",
+      "type": "movie",
+      "name": "Matrix",
+      "releaseInfo": "1999",
+      "poster": "https://images.metahub.space/poster/small/tt0133093/img"
+    },
+    {
+      "id": "tt0113481",
+      "type": "movie",
+      "name": "Johnny Mnemonic",
+      "releaseInfo": "1995",
+      "poster": "https://images.metahub.space/poster/small/tt0113481/img"
+    },
+    {
+      "id": "tt0114558",
+      "type": "movie",
+      "name": "Estranhos Prazeres",
+      "releaseInfo": "1995",
+      "poster": "https://images.metahub.space/poster/small/tt0114558/img"
+    },
+    {
+      "id": "tt0093870",
+      "type": "movie",
+      "name": "RoboCop",
+      "releaseInfo": "1987",
+      "poster": "https://images.metahub.space/poster/small/tt0093870/img"
+    }
+  ]
+}
